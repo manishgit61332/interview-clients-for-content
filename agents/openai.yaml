@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client Content Interviewer"
+  short_description: "Build verified narratives and shoot-ready content"
+  default_prompt: "Use $interview-clients-for-content to ground my story in verified context, build a clear content narrative, and coach the next videos."
